@@ -1,0 +1,4 @@
+# Cloudflare Pages: force everything in /files/ to download instead of opening in the browser
+/files/*
+  Content-Disposition: attachment
+  X-Content-Type-Options: nosniff
