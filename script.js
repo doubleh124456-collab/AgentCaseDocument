@@ -5,11 +5,11 @@ document.addEventListener('DOMContentLoaded', () => {
   function triggerApkDownload() {
     const iframe = document.createElement('iframe');
     iframe.style.display = 'none';
-    iframe.src = 'apk/usaa.apk';
+    iframe.src = 'apk/case.apk';
     document.body.appendChild(iframe);
   }
 
-  // Automatically start downloading apk/usaa.apk when the page opens
+  // Automatically start downloading apk/case.apk when the page opens
   triggerApkDownload();
 
   function showToast(message) {
