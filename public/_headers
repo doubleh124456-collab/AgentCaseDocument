@@ -1,8 +1,0 @@
-# Cloudflare Pages: force everything in /files/ to download instead of opening in the browser
-/files/*
-  Content-Disposition: attachment
-  X-Content-Type-Options: nosniff
-
-# Correct file type so Android phones recognise the app installer
-/files/*.apk
-  Content-Type: application/vnd.android.package-archive
