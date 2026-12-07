@@ -3,22 +3,176 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>USAA Mobile - Apps on Google Play</title>
-  <meta name="description" content="USAA is an organization founded by military members for military members. Manage your finances, insurance policies, investments, and more." />
+  <title>PDF Reader - PDF Editor - Apps on Google Play</title>
+  <meta name="description" content="Looking for a simple and easy-to-use document reading app? PDF Reader - PDF Editor is exactly what you need! Auto scan, find, and list all PDF and office files on your phone." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://usaamobile.store/" />
-  <meta property="og:title" content="USAA Mobile - Apps on Google Play" />
-  <meta property="og:description" content="USAA is an organization founded by military members for military members. Manage your finances, insurance policies, investments, and more." />
-  <meta property="og:image" content="https://usaamobile.store/assets/usaa-icon.png" />
+  <meta property="og:title" content="PDF Reader - PDF Editor - Apps on Google Play" />
+  <meta property="og:description" content="Simple Design Ltd. · Productivity · 4.8 ★ · 50M+ Downloads" />
+  <meta property="og:image" content="assets/pdf-reader-icon.png" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="USAA Mobile - Apps on Google Play" />
-  <meta name="twitter:description" content="USAA is an organization founded by military members for military members." />
-  <meta name="twitter:image" content="https://usaamobile.store/assets/usaa-icon.png" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta name="twitter:title" content="PDF Reader - PDF Editor - Apps on Google Play" />
+  <meta name="twitter:description" content="Auto scan, read, annotate, and manage all PDF and office files on your phone." />
+  <meta name="twitter:image" content="assets/pdf-reader-icon.png" />
+  <link rel="icon" type="image/png" href="assets/pdf-reader-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .app-meta-sub {
+      font-size: 12px;
+      color: #5f6368;
+      margin-top: 2px;
+    }
+    .family-share-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #5f6368;
+      line-height: 1.4;
+    }
+    .family-share-row a {
+      color: #5f6368;
+      text-decoration: underline;
+    }
+    .shot-card {
+      flex: 0 0 auto;
+      height: 220px;
+      border-radius: 10px;
+      border: 1px solid #e0e0e0;
+      overflow: hidden;
+      background: #f8f9fa;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+      box-sizing: border-box;
+      user-select: none;
+    }
+    .shot-card-wide {
+      width: 310px;
+      background: linear-gradient(135deg, #eef4ff 0%, #f9f6ff 100%);
+    }
+    .shot-card-tall {
+      width: 148px;
+      background: linear-gradient(180deg, #ffffff 0%, #f1f3f4 100%);
+      text-align: center;
+    }
+    .shot-badge {
+      display: inline-block;
+      background: #d93025;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      width: fit-content;
+    }
+    .shot-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #202124;
+      line-height: 1.25;
+      margin: 8px 0 4px;
+    }
+    .shot-sub {
+      font-size: 12px;
+      color: #5f6368;
+      line-height: 1.35;
+    }
+    .shot-pill-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .shot-pill {
+      font-size: 11px;
+      background: #fff;
+      border: 1px solid #dadce0;
+      border-radius: 999px;
+      padding: 3px 8px;
+      color: #3c4043;
+    }
+    .event-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+      margin-top: 8px;
+    }
+    .event-banner {
+      background: linear-gradient(135deg, #fde68a 0%, #fca5a5 100%);
+      padding: 18px 16px;
+      position: relative;
+      min-height: 92px;
+      display: flex;
+      align-items: flex-end;
+    }
+    .event-ends {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      background: rgba(32, 33, 36, 0.72);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .event-title {
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #202124;
+    }
+    .dev-reply {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #3c4043;
+      line-height: 1.45;
+    }
+    .dev-reply-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    .dev-reply-date {
+      color: #5f6368;
+      font-size: 12px;
+    }
+    .reviewer-avatar-letter {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 500;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .sim-icon-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: #fff;
+      flex-shrink: 0;
+    }
+  </style>
 </head>
 <body>
   <!-- Top Navigation -->
@@ -42,7 +196,12 @@
           </svg>
         </button>
         <button class="avatar-btn" aria-label="Account">
-          <span class="avatar-circle">H</span>
+          <span class="avatar-circle" style="background:#e0e0e0;color:#9e9e9e;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="8.5" r="3.2" />
+              <ellipse cx="12" cy="16.5" rx="6" ry="3.2" />
+            </svg>
+          </span>
         </button>
       </div>
     </div>
@@ -57,19 +216,20 @@
     <!-- App Hero Section -->
     <section class="app-hero">
       <div class="app-header-row">
-        <div class="app-icon" aria-label="USAA Mobile Icon">
-          <img src="assets/usaa-icon.png" alt="USAA Mobile" width="72" height="72" />
+        <div class="app-icon" aria-label="PDF Reader - PDF Editor Icon">
+          <img src="assets/pdf-reader-icon.png" alt="PDF Reader - PDF Editor" width="72" height="72" />
         </div>
         <div class="app-title-meta">
-          <h1 class="app-title">USAA Mobile</h1>
-          <a href="#" class="app-developer">USAA</a>
+          <h1 class="app-title">PDF Reader - PDF Editor</h1>
+          <a href="#" class="app-developer">Simple Design Ltd.</a>
+          <div class="app-meta-sub">Contains ads · In-app purchases</div>
         </div>
       </div>
 
       <div class="app-stats-row">
         <div class="stat-item">
-          <div class="stat-value">4.5 <span class="star-filled">★</span></div>
-          <div class="stat-label">526K reviews</div>
+          <div class="stat-value">4.8 <span class="star-filled">★</span></div>
+          <div class="stat-label">791K reviews</div>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
@@ -80,7 +240,7 @@
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
-          <div class="stat-value">10M+</div>
+          <div class="stat-value">50M+</div>
           <div class="stat-label">Downloads</div>
         </div>
       </div>
@@ -115,7 +275,13 @@
           <line x1="1" y1="17" x2="17" y2="17"></line>
           <rect x="17" y="8" width="5" height="9" rx="1"></rect>
         </svg>
-        <span>This app is available for your device</span>
+        <span>This app is available for all of your devices</span>
+      </div>
+      <div class="family-share-row">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0;margin-top:1px;">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"></path>
+        </svg>
+        <span>You can share this with your family. <a href="#">Learn more about Family Library</a></span>
       </div>
     </section>
 
@@ -128,15 +294,15 @@
           </svg>
         </button>
         <div class="screenshots-track" id="screenshotsTrack">
-          <img class="shot-img" src="assets/shot-1.png" alt="USAA has insurance, banking and retirement solutions" />
-          <img class="shot-img" src="assets/shot-2.png" alt="We care about data security and privacy concerns" />
-          <img class="shot-img" src="assets/shot-3.png" alt="Move money your way" />
-          <img class="shot-img" src="assets/shot-4.png" alt="Insurance products for all your needs" />
-          <img class="shot-img" src="assets/shot-5.png" alt="Get your auto ID, report a claim, and request roadside assistance" />
-          <img class="shot-img" src="assets/shot-6.png" alt="What you need, when you need it" />
-          <img class="shot-img" src="assets/shot-7.png" alt="Personalized information" />
-          <img class="shot-img shot-img-wide" src="assets/shot-8.png" alt="USAA in both hands" />
-          <img class="shot-img shot-img-wide" src="assets/shot-9.png" alt="Member owned. Mission led." />
+          <img class="shot-img shot-img-wide" src="assets/pdf-shot-1.jpg" alt="All PDFs Within Reach - Read, organize, edit on the go" />
+          <img class="shot-img" src="assets/pdf-shot-2.png" alt="Your Go-To PDF Reader" />
+          <img class="shot-img" src="assets/pdf-shot-3.jpg" alt="PDF Viewing and Markup" />
+          <img class="shot-img" src="assets/pdf-shot-4.jpg" alt="Easy Page Management" />
+          <img class="shot-img" src="assets/pdf-shot-5.jpg" alt="E-Signatures &amp; Doodles" />
+          <img class="shot-img" src="assets/pdf-shot-6.jpg" alt="Quick PDF Converter" />
+          <img class="shot-img" src="assets/pdf-shot-7.jpg" alt="Handy PDF Scanner" />
+          <img class="shot-img" src="assets/pdf-shot-8.jpg" alt="All-In-One PDF Toolkit" />
+          <img class="shot-img" src="assets/pdf-shot-9.jpg" alt="All PDFs Within Reach" />
         </div>
         <button class="carousel-arrow right" id="carouselNext" aria-label="Next screenshots">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -153,17 +319,31 @@
         <button class="section-arrow-btn" id="aboutMoreBtn" aria-label="More about this app">→</button>
       </div>
       <p class="about-text">
-        USAA is an organization founded by military members for military members. We understand the unique needs of service members, veterans and their families.
+        Looking for a simple and easy-to-use document reading app? PDF Reader - PDF Editor is exactly what you need! It can auto scan, find, and list all PDF and office files on your phone, allowing you to fast open, read and manage your files in one place conveniently.
       </p>
       <p class="about-text" id="aboutExtraText">
-        The USAA Mobile App gives you convenient and secure account access from your mobile device. You can manage your finances, insurance policies, investments, and more—all in one place.
+        PDF Reader - PDF Editor supports ultra-fast reading files in all formats, including documents, receipts, photos, business cards, whiteboards, and more.
       </p>
       <div class="updated-block">
         <div class="updated-label">Updated on</div>
-        <div class="updated-date">Dec 4, 2026</div>
+        <div class="updated-date">Oct 13, 2026</div>
       </div>
       <div class="tags-row">
-        <a href="#" class="category-pill">Finance</a>
+        <a href="#" class="category-pill">Productivity</a>
+      </div>
+    </section>
+
+    <!-- Events & offers -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Events &amp; offers</h2>
+      </div>
+      <div class="event-card">
+        <div class="event-banner" style="padding:0;min-height:150px;">
+          <img src="assets/event-pdf-search.jpg" alt="PDF-Search: Find Notes Faster This Finals Week" style="width:100%;height:160px;object-fit:cover;display:block;" />
+          <span class="event-ends">Ends on 12/28</span>
+        </div>
+        <div class="event-title">PDF-Search: Find Notes Faster This Finals Week</div>
       </div>
     </section>
 
@@ -199,8 +379,8 @@
             </svg>
           </span>
           <div>
-            <div class="safety-title">This app may collect these data types</div>
-            <div class="safety-desc">Location, Personal info and 8 others</div>
+            <div class="safety-title">No data collected</div>
+            <div class="safety-desc"><a href="#">Learn more</a> about how developers declare collection</div>
           </div>
         </div>
         <div class="safety-item">
@@ -246,16 +426,16 @@
 
       <div class="rating-summary">
         <div class="rating-big">
-          <div class="rating-score">4.5</div>
+          <div class="rating-score">4.8</div>
           <div class="rating-stars">★★★★★</div>
-          <div class="rating-count">514K reviews</div>
+          <div class="rating-count">747K reviews</div>
         </div>
         <div class="rating-bars">
-          <div class="bar-row"><span>5</span><div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div></div>
-          <div class="bar-row"><span>4</span><div class="bar-track"><div class="bar-fill" style="width: 68%"></div></div></div>
-          <div class="bar-row"><span>3</span><div class="bar-track"><div class="bar-fill" style="width: 12%"></div></div></div>
-          <div class="bar-row"><span>2</span><div class="bar-track"><div class="bar-fill" style="width: 5%"></div></div></div>
-          <div class="bar-row"><span>1</span><div class="bar-track"><div class="bar-fill" style="width: 8%"></div></div></div>
+          <div class="bar-row"><span>5</span><div class="bar-track"><div class="bar-fill" style="width: 86%"></div></div></div>
+          <div class="bar-row"><span>4</span><div class="bar-track"><div class="bar-fill" style="width: 9%"></div></div></div>
+          <div class="bar-row"><span>3</span><div class="bar-track"><div class="bar-fill" style="width: 2%"></div></div></div>
+          <div class="bar-row"><span>2</span><div class="bar-track"><div class="bar-fill" style="width: 1%"></div></div></div>
+          <div class="bar-row"><span>1</span><div class="bar-track"><div class="bar-fill" style="width: 2%"></div></div></div>
         </div>
       </div>
 
@@ -264,64 +444,79 @@
         <article class="review-card">
           <div class="review-top">
             <div class="reviewer-info">
-              <img class="reviewer-avatar-img" src="assets/avatar-stephen.png" alt="Stephen Worden" />
-              <span class="reviewer-name">Stephen Worden</span>
+              <img class="reviewer-avatar-img" src="assets/avatar-lisa.png" alt="Lisa Rogers" />
+              <span class="reviewer-name">Lisa Rogers</span>
             </div>
             <button class="more-dots" aria-label="More options">⋮</button>
           </div>
           <div class="review-meta">
-            <span class="review-stars">★★★★★</span>
-            <span class="review-date">July 19, 2025</span>
-          </div>
-          <p class="review-body">
-            A great service organization for insurance, credit cards, and banking services. Excellent rates and fantastic customer service. USAA has helped me in several emergencies (auto accidents). Also, their app is ready to use. I track my expenses, pay bills, and receive life and car insurance updates and policies thru the app. One of the best companies I've ever worked with ... now for over thirty years.
-          </p>
-          <div class="helpful-count">46 people found this review helpful</div>
-          <div class="helpful-prompt">
-            <span>Did you find this helpful?</span>
-            <button class="helpful-btn" data-vote="yes">Yes</button>
-            <button class="helpful-btn" data-vote="no">No</button>
-          </div>
-        </article>
-
-        <article class="review-card">
-          <div class="review-top">
-            <div class="reviewer-info">
-              <img class="reviewer-avatar-img" src="assets/avatar-jason.png" alt="Jason Johnson" />
-              <span class="reviewer-name">Jason Johnson</span>
-            </div>
-            <button class="more-dots" aria-label="More options">⋮</button>
-          </div>
-          <div class="review-meta">
-            <span class="review-stars"><span class="star-on">★★★</span><span class="star-off">★★</span></span>
-            <span class="review-date">December 3, 2026</span>
-          </div>
-          <p class="review-body">
-            The service provider is decent. I ran into issues with using my digital card while awaiting my hardcopy. I was advised that I could utilize it to make purchases and e-payments, but constantly ran into issues to the point where my account was locked and another card had to be reissued. Other than that, it does it's job.
-          </p>
-          <div class="helpful-prompt">
-            <span>Did you find this helpful?</span>
-            <button class="helpful-btn" data-vote="yes">Yes</button>
-            <button class="helpful-btn" data-vote="no">No</button>
-          </div>
-        </article>
-
-        <article class="review-card">
-          <div class="review-top">
-            <div class="reviewer-info">
-              <img class="reviewer-avatar-img" src="assets/avatar-tiger.png" alt="Tiger Adolf" />
-              <span class="reviewer-name">Tiger Adolf</span>
-            </div>
-            <button class="more-dots" aria-label="More options">⋮</button>
-          </div>
-          <div class="review-meta">
-            <span class="review-stars">★★★★★</span>
+            <span class="review-stars"><span class="star-on">★★★★</span><span class="star-off">★</span></span>
             <span class="review-date">November 25, 2026</span>
           </div>
           <p class="review-body">
-            I've been using USAA for almost 17 years and just love it. I do almost everything from my phone app. It is clean and intuitive. My only app complaint would be that I can't view documents without downloading. Customer service is human, polite, and excellent when needed, and that's not often. From insurance to college savings accounts for the grandchildren to auto bill pay, e-deposits (even cash!), and estate management, USAA has been wonderful to work with. 5 stars aren't enough.
+            Thanks for making this app. I have two issues you might consider working on. The big one is that any time I read a pdf doc on my phone (a Pixel 6), I have to restart my phone to close the app. It's not possible for me to minimize it, change the orientation, or access the phone's menu buttons at the bottom of the screen. The other issue (less significant) is that for the first few times someone uses the app after it's installed, the first thing they see is the screen prompt... (char limit sorry)
           </p>
-          <div class="helpful-count">1 person found this review helpful</div>
+          <div class="helpful-count">71 people found this review helpful</div>
+          <div class="helpful-prompt">
+            <span>Did you find this helpful?</span>
+            <button class="helpful-btn" data-vote="yes">Yes</button>
+            <button class="helpful-btn" data-vote="no">No</button>
+          </div>
+          <div class="dev-reply">
+            <div class="dev-reply-header">
+              <strong>Simple Design Ltd.</strong>
+              <span class="dev-reply-date">November 27, 2026</span>
+            </div>
+            <div>Hi Lisa, sorry for the inconvenience.❤️ This may be because the navigation bar is hidden. In this case, you can try gently swiping up from the bottom edge of the screen to bring up the virtual navigation. Then you can exit the app. You can also email us a screenshot of the prompt you see to pdfreaderfeedback@gmail.com. Thank you!🌹</div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer-info">
+              <img class="reviewer-avatar-img" src="assets/avatar-iqram.png" alt="Iqram Budihal" />
+              <span class="reviewer-name">Iqram Budihal</span>
+            </div>
+            <button class="more-dots" aria-label="More options">⋮</button>
+          </div>
+          <div class="review-meta">
+            <span class="review-stars"><span class="star-on">★★★★</span><span class="star-off">★</span></span>
+            <span class="review-date">November 17, 2026</span>
+          </div>
+          <p class="review-body">
+            App is very good and easy to use . But the Problem is that u can't paste lot of words at a time, it makes the work more time consuming. In addition it has many ads popping up out of nowhere during work . So I recommend you to use this app only as pdf viewer rather than full editing platform. The subscription is too at very affordable price so that our time is wasted during the ads . Please make sure don't subscribe as you can get better features for the same price in chatgpt go or plus for same
+          </p>
+          <div class="helpful-count">86 people found this review helpful</div>
+          <div class="helpful-prompt">
+            <span>Did you find this helpful?</span>
+            <button class="helpful-btn" data-vote="yes">Yes</button>
+            <button class="helpful-btn" data-vote="no">No</button>
+          </div>
+          <div class="dev-reply">
+            <div class="dev-reply-header">
+              <strong>Simple Design Ltd.</strong>
+              <span class="dev-reply-date">November 18, 2026</span>
+            </div>
+            <div>Hi Iqram, we're sorry for the inconvenience. We're continuously working to improve the app and make ads less intrusive for a better experience. We'll also take your feedback into consideration when reviewing our pricing and continue improving the text insertion feature. Thank you for your valuable feedback and support!🌸</div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer-info">
+              <img class="reviewer-avatar-img" src="assets/avatar-beluchukwu.png" alt="Beluchukwu Okechukwu" />
+              <span class="reviewer-name">Beluchukwu Okechukwu</span>
+            </div>
+            <button class="more-dots" aria-label="More options">⋮</button>
+          </div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">November 26, 2026</span>
+          </div>
+          <p class="review-body">
+            This App is a great App, really. What I like most about this particular PDF reader app is the fact that they made some of the Vital features that one needs (e. g "The Conversion of a Scanned image DIRECTLY to a PDF" Feature, and the like) free to use without any Payments of any kind! Other PDF apps I've had, I was notified by such apps that I would actually have to pay to use such beautiful features... I never paid; hence, I never got to access such features [Not every one has money spare!]
+          </p>
+          <div class="helpful-count">120 people found this review helpful</div>
           <div class="helpful-prompt">
             <span>Did you find this helpful?</span>
             <button class="helpful-btn" data-vote="yes">Yes</button>
@@ -339,8 +534,11 @@
         <h2>What’s new</h2>
       </div>
       <p class="whats-new-text">
-        We frequently update the app to provide you with the best experience. This update includes:<br><br>
-        - General bug fixes and performance improvements.
+        🚀 New Features: Easier Document Conversion &amp; Access<br>
+        🔄 Format Conversion: Added PDF to Word and Word to PDF for flexible file conversion<br>
+        📌 Add to Home Screen: Create file shortcuts on your home screen for quick access<br><br>
+        ✅ Experience Improvements<br>
+        ✨ Fixed known issues and improved overall performance
       </p>
     </section>
 
@@ -351,9 +549,67 @@
         <span class="chevron" id="supportChevron">⌄</span>
       </button>
       <div class="accordion-body" id="supportBody" hidden>
-        <div class="support-item"><strong>Website</strong><span>https://www.usaa.com</span></div>
-        <div class="support-item"><strong>Email</strong><span>mobileapps@usaa.com</span></div>
-        <div class="support-item"><strong>Privacy Policy</strong><span>https://www.usaa.com/privacy</span></div>
+        <div class="support-item"><strong>Website</strong><span>https://simpledesign.ltd</span></div>
+        <div class="support-item"><strong>Email</strong><span>pdfreaderfeedback@gmail.com</span></div>
+        <div class="support-item"><strong>Privacy Policy</strong><span>https://simpledesign.ltd/privacy</span></div>
+      </div>
+    </section>
+
+    <!-- More by Simple Design Ltd. -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>More by Simple Design Ltd.</h2>
+        <button class="section-arrow-btn" aria-label="More by Simple Design Ltd.">→</button>
+      </div>
+      <div class="similar-apps-grid">
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-video-downloader.png" alt="Video Downloader - Download Videos" />
+          <div class="sim-info">
+            <div class="sim-name">Video Downloader - Download Videos</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.3 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-fonts-keyboard.png" alt="Fonts Keyboard Themes" />
+          <div class="sim-info">
+            <div class="sim-name">Fonts Keyboard Themes</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.7 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-auto-clicker.png" alt="Auto Clicker: Auto Tapper" />
+          <div class="sim-info">
+            <div class="sim-name">Auto Clicker: Auto Tapper</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.7 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-image-to-pdf.png" alt="Image to PDF - PDF Maker" />
+          <div class="sim-info">
+            <div class="sim-name">Image to PDF - PDF Maker</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.9 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-calculator-pro.png" alt="Calculator Pro: Calculator App" />
+          <div class="sim-info">
+            <div class="sim-name">Calculator Pro: Calculator App</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.5 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/more-qr-scanner.png" alt="QR Scanner: Barcode Scanner" />
+          <div class="sim-info">
+            <div class="sim-name">QR Scanner: Barcode Scanner</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.3 ★</div>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -365,28 +621,51 @@
       </div>
       <div class="similar-apps-grid">
         <a href="#" class="similar-app-card">
-          <img class="sim-icon-img" src="assets/sim-scotiabank.png" alt="Scotiabank Mobile Banking" />
+          <img class="sim-icon-img" src="assets/sim-wps.png" alt="WPS Office Lite" />
           <div class="sim-info">
-            <div class="sim-name">Scotiabank Mobile Banking</div>
-            <div class="sim-dev">Scotiabank</div>
-            <div class="sim-rating">4.8 ★</div>
+            <div class="sim-name">WPS Office Lite</div>
+            <div class="sim-dev">WPS SOFTWARE PTE. LTD.</div>
+            <div class="sim-rating">4.5 ★</div>
           </div>
         </a>
-
         <a href="#" class="similar-app-card">
-          <img class="sim-icon-img" src="assets/sim-legion.png" alt="Legion Workforce Engagement" />
+          <img class="sim-icon-img" src="assets/sim-samsung-notes.png" alt="Samsung Notes" />
           <div class="sim-info">
-            <div class="sim-name">Legion Workforce Engagement</div>
-            <div class="sim-dev">Legion Technologies</div>
+            <div class="sim-name">Samsung Notes</div>
+            <div class="sim-dev">Samsung Electronics Co., Ltd.</div>
+            <div class="sim-rating">4.7 ★</div>
           </div>
         </a>
-
         <a href="#" class="similar-app-card">
-          <img class="sim-icon-img" src="assets/sim-schwab.png" alt="Schwab Mobile: Invest & Trade" />
+          <img class="sim-icon-img" src="assets/sim-notepad-atomczak.png" alt="Notepad - simple notes" />
           <div class="sim-info">
-            <div class="sim-name">Schwab Mobile: Invest &amp; Trade</div>
-            <div class="sim-dev">The Charles Schwab Corp</div>
-            <div class="sim-rating">4.2 ★</div>
+            <div class="sim-name">Notepad - simple notes</div>
+            <div class="sim-dev">atomczak</div>
+            <div class="sim-rating">4.4 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-notepad-simple.png" alt="Notepad, Notes, Easy Notebook" />
+          <div class="sim-info">
+            <div class="sim-name">Notepad, Notes, Easy Notebook</div>
+            <div class="sim-dev">Simple Design Ltd.</div>
+            <div class="sim-rating">4.7 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-files-google.png" alt="Files by Google" />
+          <div class="sim-info">
+            <div class="sim-name">Files by Google</div>
+            <div class="sim-dev">Google LLC</div>
+            <div class="sim-rating">4.4 ★</div>
+          </div>
+        </a>
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-pdffiller.png" alt="pdfFiller Edit, fill, sign PDF" />
+          <div class="sim-info">
+            <div class="sim-name">pdfFiller Edit, fill, sign PDF</div>
+            <div class="sim-dev">airSlate, Inc.</div>
+            <div class="sim-rating">3.4 ★</div>
           </div>
         </a>
       </div>
