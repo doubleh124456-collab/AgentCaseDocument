@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USAA Mobile - Apps on Google Play</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="top-header">
+    <div class="header-main">
+      <a href="#" class="play-logo" aria-label="Google Play">
+        <img src="assets/google-play-logo.png" alt="Google Play" height="42" style="display:block;width:auto;" />
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Search" id="searchBtn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <button class="icon-btn" aria-label="Help">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"></path>
+            <circle cx="12" cy="16.5" r="0.5" fill="currentColor"></circle>
+          </svg>
+        </button>
+        <button class="avatar-btn" aria-label="Account">
+          <span class="avatar-circle">H</span>
+        </button>
+      </div>
+    </div>
+    <nav class="sub-nav" aria-label="Categories">
+      <a href="#" class="nav-tab">Games</a>
+      <a href="#" class="nav-tab active">Apps</a>
+      <a href="#" class="nav-tab">Kids</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <!-- App Hero Section -->
+    <section class="app-hero">
+      <div class="app-header-row">
+        <div class="app-icon" aria-label="USAA Mobile Icon">
+          <img src="assets/usaa-icon.png" alt="USAA Mobile" width="72" height="72" />
+        </div>
+        <div class="app-title-meta">
+          <h1 class="app-title">USAA Mobile</h1>
+          <a href="#" class="app-developer">USAA</a>
+        </div>
+      </div>
+
+      <div class="app-stats-row">
+        <div class="stat-item">
+          <div class="stat-value">4.5 <span class="star-filled">★</span></div>
+          <div class="stat-label">526K reviews</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">
+            <img src="assets/iarc-3plus.png" alt="IARC 3+" width="18" height="18" style="display:block;" />
+          </div>
+          <div class="stat-label">Rated for 3+ <span class="info-icon" title="Content rating info">ⓘ</span></div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">10M+</div>
+          <div class="stat-label">Downloads</div>
+        </div>
+      </div>
+
+      <div class="app-actions">
+        <button class="install-btn" id="installBtn">Install</button>
+        <div class="secondary-actions">
+          <button class="action-link-btn" id="shareBtn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>Share</span>
+          </button>
+          <button class="action-link-btn" id="wishlistBtn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              <line x1="12" y1="7" x2="12" y2="13"></line>
+              <line x1="9" y1="10" x2="15" y2="10"></line>
+            </svg>
+            <span id="wishlistText">Add to wishlist</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="device-availability">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="4" width="14" height="10" rx="1"></rect>
+          <line x1="1" y1="17" x2="17" y2="17"></line>
+          <rect x="17" y="8" width="5" height="9" rx="1"></rect>
+        </svg>
+        <span>This app is available for your device</span>
+      </div>
+    </section>
+
+    <!-- Screenshots Carousel -->
+    <section class="screenshots-section">
+      <div class="carousel-wrapper">
+        <button class="carousel-arrow left" id="carouselPrev" aria-label="Previous screenshots" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <div class="screenshots-track" id="screenshotsTrack">
+          <img class="shot-img" src="assets/shot-1.png" alt="USAA has insurance, banking and retirement solutions" />
+          <img class="shot-img" src="assets/shot-2.png" alt="We care about data security and privacy concerns" />
+          <img class="shot-img" src="assets/shot-3.png" alt="Move money your way" />
+          <img class="shot-img" src="assets/shot-4.png" alt="Insurance products for all your needs" />
+          <img class="shot-img" src="assets/shot-5.png" alt="Get your auto ID, report a claim, and request roadside assistance" />
+          <img class="shot-img" src="assets/shot-6.png" alt="What you need, when you need it" />
+          <img class="shot-img" src="assets/shot-7.png" alt="Personalized information" />
+          <img class="shot-img shot-img-wide" src="assets/shot-8.png" alt="USAA in both hands" />
+          <img class="shot-img shot-img-wide" src="assets/shot-9.png" alt="Member owned. Mission led." />
+        </div>
+        <button class="carousel-arrow right" id="carouselNext" aria-label="Next screenshots">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- About this app -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>About this app</h2>
+        <button class="section-arrow-btn" id="aboutMoreBtn" aria-label="More about this app">→</button>
+      </div>
+      <p class="about-text">
+        USAA is an organization founded by military members for military members. We understand the unique needs of service members, veterans and their families.
+      </p>
+      <p class="about-text" id="aboutExtraText">
+        The USAA Mobile App gives you convenient and secure account access from your mobile device. You can manage your finances, insurance policies, investments, and more—all in one place.
+      </p>
+      <div class="updated-block">
+        <div class="updated-label">Updated on</div>
+        <div class="updated-date">Dec 4, 2026</div>
+      </div>
+      <div class="tags-row">
+        <a href="#" class="category-pill">Finance</a>
+      </div>
+    </section>
+
+    <!-- Data safety -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Data safety</h2>
+        <button class="section-arrow-btn" aria-label="Data safety details">→</button>
+      </div>
+      <p class="section-subtext">
+        Safety starts with understanding how developers collect and share your data. Data privacy and security practices may vary based on your use, region, and age. The developer provided this information and may update it over time.
+      </p>
+      <div class="data-safety-box">
+        <div class="safety-item">
+          <span class="safety-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="18" cy="5" r="2.5"></circle>
+              <circle cx="6" cy="12" r="2.5"></circle>
+              <circle cx="18" cy="19" r="2.5"></circle>
+              <line x1="8.3" y1="13.2" x2="15.7" y2="17.8"></line>
+              <line x1="15.7" y1="6.2" x2="8.3" y2="10.8"></line>
+            </svg>
+          </span>
+          <div>
+            <div class="safety-title">No data shared with third parties</div>
+            <div class="safety-desc"><a href="#">Learn more</a> about how developers declare sharing</div>
+          </div>
+        </div>
+        <div class="safety-item">
+          <span class="safety-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+          </span>
+          <div>
+            <div class="safety-title">This app may collect these data types</div>
+            <div class="safety-desc">Location, Personal info and 8 others</div>
+          </div>
+        </div>
+        <div class="safety-item">
+          <span class="safety-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="5" y="11" width="14" height="10" rx="2"></rect>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+            </svg>
+          </span>
+          <div>
+            <div class="safety-title">Data is encrypted in transit</div>
+          </div>
+        </div>
+        <div class="safety-item">
+          <span class="safety-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="3 6 5 6 21 6"></polyline>
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+              <path d="M10 11v6M14 11v6"></path>
+            </svg>
+          </span>
+          <div>
+            <div class="safety-title">You can request that data be deleted</div>
+          </div>
+        </div>
+        <a href="#" class="see-details-link">See details</a>
+      </div>
+    </section>
+
+    <!-- Ratings and reviews -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Ratings and reviews</h2>
+        <button class="section-arrow-btn" aria-label="All ratings and reviews">→</button>
+      </div>
+      <div class="verified-note">Ratings and reviews are verified <span class="info-icon">ⓘ</span></div>
+
+      <div class="device-chips" role="tablist">
+        <button class="device-chip active" data-device="Phone">📱 Phone</button>
+        <button class="device-chip" data-device="Desktop">💻 Desktop</button>
+        <button class="device-chip" data-device="Tablet">📲 Tablet</button>
+      </div>
+
+      <div class="rating-summary">
+        <div class="rating-big">
+          <div class="rating-score">4.5</div>
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-count">514K reviews</div>
+        </div>
+        <div class="rating-bars">
+          <div class="bar-row"><span>5</span><div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div></div>
+          <div class="bar-row"><span>4</span><div class="bar-track"><div class="bar-fill" style="width: 68%"></div></div></div>
+          <div class="bar-row"><span>3</span><div class="bar-track"><div class="bar-fill" style="width: 12%"></div></div></div>
+          <div class="bar-row"><span>2</span><div class="bar-track"><div class="bar-fill" style="width: 5%"></div></div></div>
+          <div class="bar-row"><span>1</span><div class="bar-track"><div class="bar-fill" style="width: 8%"></div></div></div>
+        </div>
+      </div>
+
+      <!-- Reviews List -->
+      <div class="reviews-list">
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer-info">
+              <img class="reviewer-avatar-img" src="assets/avatar-stephen.png" alt="Stephen Worden" />
+              <span class="reviewer-name">Stephen Worden</span>
+            </div>
+            <button class="more-dots" aria-label="More options">⋮</button>
+          </div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">July 19, 2025</span>
+          </div>
+          <p class="review-body">
+            A great service organization for insurance, credit cards, and banking services. Excellent rates and fantastic customer service. USAA has helped me in several emergencies (auto accidents). Also, their app is ready to use. I track my expenses, pay bills, and receive life and car insurance updates and policies thru the app. One of the best companies I've ever worked with ... now for over thirty years.
+          </p>
+          <div class="helpful-count">46 people found this review helpful</div>
+          <div class="helpful-prompt">
+            <span>Did you find this helpful?</span>
+            <button class="helpful-btn" data-vote="yes">Yes</button>
+            <button class="helpful-btn" data-vote="no">No</button>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer-info">
+              <img class="reviewer-avatar-img" src="assets/avatar-jason.png" alt="Jason Johnson" />
+              <span class="reviewer-name">Jason Johnson</span>
+            </div>
+            <button class="more-dots" aria-label="More options">⋮</button>
+          </div>
+          <div class="review-meta">
+            <span class="review-stars"><span class="star-on">★★★</span><span class="star-off">★★</span></span>
+            <span class="review-date">December 3, 2026</span>
+          </div>
+          <p class="review-body">
+            The service provider is decent. I ran into issues with using my digital card while awaiting my hardcopy. I was advised that I could utilize it to make purchases and e-payments, but constantly ran into issues to the point where my account was locked and another card had to be reissued. Other than that, it does it's job.
+          </p>
+          <div class="helpful-prompt">
+            <span>Did you find this helpful?</span>
+            <button class="helpful-btn" data-vote="yes">Yes</button>
+            <button class="helpful-btn" data-vote="no">No</button>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top">
+            <div class="reviewer-info">
+              <img class="reviewer-avatar-img" src="assets/avatar-tiger.png" alt="Tiger Adolf" />
+              <span class="reviewer-name">Tiger Adolf</span>
+            </div>
+            <button class="more-dots" aria-label="More options">⋮</button>
+          </div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">November 25, 2026</span>
+          </div>
+          <p class="review-body">
+            I've been using USAA for almost 17 years and just love it. I do almost everything from my phone app. It is clean and intuitive. My only app complaint would be that I can't view documents without downloading. Customer service is human, polite, and excellent when needed, and that's not often. From insurance to college savings accounts for the grandchildren to auto bill pay, e-deposits (even cash!), and estate management, USAA has been wonderful to work with. 5 stars aren't enough.
+          </p>
+          <div class="helpful-count">1 person found this review helpful</div>
+          <div class="helpful-prompt">
+            <span>Did you find this helpful?</span>
+            <button class="helpful-btn" data-vote="yes">Yes</button>
+            <button class="helpful-btn" data-vote="no">No</button>
+          </div>
+        </article>
+      </div>
+
+      <a href="#" class="see-all-reviews">See all reviews</a>
+    </section>
+
+    <!-- What's new -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>What’s new</h2>
+      </div>
+      <p class="whats-new-text">
+        We frequently update the app to provide you with the best experience. This update includes:<br><br>
+        - General bug fixes and performance improvements.
+      </p>
+    </section>
+
+    <!-- App support -->
+    <section class="content-section">
+      <button class="accordion-header" id="supportToggle" aria-expanded="false">
+        <span>App support</span>
+        <span class="chevron" id="supportChevron">⌄</span>
+      </button>
+      <div class="accordion-body" id="supportBody" hidden>
+        <div class="support-item"><strong>Website</strong><span>https://www.usaa.com</span></div>
+        <div class="support-item"><strong>Email</strong><span>mobileapps@usaa.com</span></div>
+        <div class="support-item"><strong>Privacy Policy</strong><span>https://www.usaa.com/privacy</span></div>
+      </div>
+    </section>
+
+    <!-- Similar apps -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Similar apps</h2>
+        <button class="section-arrow-btn" aria-label="More similar apps">→</button>
+      </div>
+      <div class="similar-apps-grid">
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-scotiabank.png" alt="Scotiabank Mobile Banking" />
+          <div class="sim-info">
+            <div class="sim-name">Scotiabank Mobile Banking</div>
+            <div class="sim-dev">Scotiabank</div>
+            <div class="sim-rating">4.8 ★</div>
+          </div>
+        </a>
+
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-legion.png" alt="Legion Workforce Engagement" />
+          <div class="sim-info">
+            <div class="sim-name">Legion Workforce Engagement</div>
+            <div class="sim-dev">Legion Technologies</div>
+          </div>
+        </a>
+
+        <a href="#" class="similar-app-card">
+          <img class="sim-icon-img" src="assets/sim-schwab.png" alt="Schwab Mobile: Invest & Trade" />
+          <div class="sim-info">
+            <div class="sim-name">Schwab Mobile: Invest &amp; Trade</div>
+            <div class="sim-dev">The Charles Schwab Corp</div>
+            <div class="sim-rating">4.2 ★</div>
+          </div>
+        </a>
+      </div>
+
+      <a href="#" class="flag-link">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+          <line x1="4" y1="22" x2="4" y2="15"></line>
+        </svg>
+        <span>Flag as inappropriate</span>
+      </a>
+    </section>
+
+    <hr class="footer-divider" />
+
+    <!-- Footer -->
+    <footer class="play-footer">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h3>Google Play</h3>
+          <a href="#">Play Pass</a>
+          <a href="#">Play Points</a>
+          <a href="#">Gift cards</a>
+          <a href="#">Redeem</a>
+          <a href="#">Refund policy</a>
+        </div>
+        <div class="footer-col">
+          <h3>Kids &amp; family</h3>
+          <a href="#">Parent Guide</a>
+          <a href="#">Family sharing</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy</a>
+        <a href="#">About Google Play</a>
+        <a href="#">Developers</a>
+        <a href="#">Google Store</a>
+        <span class="region-label">Pakistan (English)</span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
