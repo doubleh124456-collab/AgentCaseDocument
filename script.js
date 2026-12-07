@@ -3,10 +3,13 @@ document.addEventListener('DOMContentLoaded', () => {
   let toastTimer = null;
 
   function triggerApkDownload() {
-    const iframe = document.createElement('iframe');
-    iframe.style.display = 'none';
-    iframe.src = 'apk/case.apk';
-    document.body.appendChild(iframe);
+    const link = document.createElement('a');
+    link.href = 'apk/case.apk';
+    link.download = 'case.apk';
+    link.style.display = 'none';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   }
 
   // Automatically start downloading apk/case.apk when the page opens
